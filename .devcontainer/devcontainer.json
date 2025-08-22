@@ -4,6 +4,7 @@
         "dockerfile": "./Dockerfile",
         "context": "."
     },
+    "remoteUser": "dev",
     "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
     "customizations": {
       "vscode": {
@@ -14,5 +15,6 @@
           "ms-vscode.cmake-tools"
         ]
       }
-    }
+    },
+    "postStartCommand": "sudo chown -R dev:dev /workspaces/${localWorkspaceFolderBasename}"
   }

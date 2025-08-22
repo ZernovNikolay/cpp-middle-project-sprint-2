@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/workspaces/cpp-middle-project-sprint-2/build-debug",
+  "command": "/usr/bin/c++  -I/workspaces/cpp-middle-project-sprint-2/include -g -std=c++23 -Wfatal-errors -Wall -Werror -fmax-errors=1 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/scan_tests.dir/tests/main.cpp.o -c /workspaces/cpp-middle-project-sprint-2/tests/main.cpp",
+  "file": "/workspaces/cpp-middle-project-sprint-2/tests/main.cpp",
+  "output": "CMakeFiles/scan_tests.dir/tests/main.cpp.o"
+},
+{
+  "directory": "/workspaces/cpp-middle-project-sprint-2/build-debug",
+  "command": "/usr/bin/c++  -I/workspaces/cpp-middle-project-sprint-2/include -g -std=c++23 -Wfatal-errors -Wall -Werror -fmax-errors=1 -DGTEST_HAS_PTHREAD=1 -o CMakeFiles/scan_tests.dir/tests/scan_test.cpp.o -c /workspaces/cpp-middle-project-sprint-2/tests/scan_test.cpp",
+  "file": "/workspaces/cpp-middle-project-sprint-2/tests/scan_test.cpp",
+  "output": "CMakeFiles/scan_tests.dir/tests/scan_test.cpp.o"
+}
+]

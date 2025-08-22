@@ -1,0 +1,4 @@
+/workspaces/cpp-middle-project-sprint-2/build-debug/CMakeFiles/scan_tests.dir
+/workspaces/cpp-middle-project-sprint-2/build-debug/CMakeFiles/test.dir
+/workspaces/cpp-middle-project-sprint-2/build-debug/CMakeFiles/edit_cache.dir
+/workspaces/cpp-middle-project-sprint-2/build-debug/CMakeFiles/rebuild_cache.dir
