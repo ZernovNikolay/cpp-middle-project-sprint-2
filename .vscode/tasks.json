@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "GCC: Build Debug app",
+            "type": "shell",
+            "command": [
+                "mkdir ${workspaceFolder}/build-debug ;",
+                "cd ${workspaceFolder}/build-debug ;",
+                "cmake -DCMAKE_BUILD_TYPE=Debug .. && make -j4",
+            ],
+            "presentation": {
+                "clear": true
+            },
+            "hide": false,
+            "group": {
+                "kind": "build"
+            }
+        }
+    ]
+}
